@@ -5,8 +5,8 @@
 
 - **University:** Brainware University
 - **Course:** BCA (MAWT)
-- **Student Name:** Swarnali Dhali
-- **Student Code:** BWU/BCM/24/001
+- **Student Name:** Suvojit saha
+- **Student Code:** BWU/BCM/24/025
 - **Subject:** Machine Learning
 - **Project Type:** Project-Based Learning (PBL)
 - **Project Topic:** E-Commerce Shipping and Delivery Delay Prediction
@@ -203,8 +203,8 @@ The interactive simulator makes the project easier to demonstrate and allows use
 
 ---
 
-**Developed by:** Swarnali Dhali  
-**Student Code:** BWU/BCM/24/001  
+**Developed by:** Suvojit saha  
+**Student Code:** BWU/BCM/24/025  
 **Course:** BCA (MAWT)  
 **University:** Brainware University  
 **Project:** Machine Learning PBL
